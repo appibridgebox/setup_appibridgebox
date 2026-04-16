@@ -3,7 +3,7 @@
 > The turn-key, open-source bridge connecting your tests with mobile devices.
 
 <p align="center">
-  <img src="[LINK_TO_YOUR_LOGO_ON_GITHUB.png]" alt="AppiBridgeBox Logo" width="300px"/>
+  <img src="AppiBridgeBox_logo.png" alt="AppiBridgeBox Logo" width="300px"/>
 </p>
 
 ## Overview
@@ -29,7 +29,7 @@ Instead of managing complex dependencies and device configurations on your local
 
 ## Quick Start (Preview)
 
-*Note: ABB is currently in [ALPHA/BETA/ACTIVE DEVELOPMENT].*
+*Note: ABB is currently in [ACTIVE DEVELOPMENT].*
 
 ### Prerequisites
 
